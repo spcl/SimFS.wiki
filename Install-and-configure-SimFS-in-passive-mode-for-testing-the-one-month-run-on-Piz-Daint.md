@@ -1,5 +1,5 @@
 
-# Installing
+# Installing SimFS
 
 1) SSH to Piz Daint
 
@@ -32,16 +32,11 @@ cat PATHS.in.daint | sed -e "s%__SDAVI_DIR__%$(pwd)/%" > PATHS.in
 ./build_dvlib_x86.sh --netcdf /opt/cray/pe/netcdf/4.4.1.1.3/generic
 ```
 
-Open PATHS.in and set SDAVI_DIR (line 43) to the current directory
+# Virtualizing lm_f
 
 
+### Processing Logs
 
-# Running SimFS
 
-## Passive Mode
-
-### Plotting Data
-
-## Active Mode
 
 

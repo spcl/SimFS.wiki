@@ -32,7 +32,7 @@ cat PATHS.in.daint | sed -e "s%__SDAVI_DIR__%$(pwd)/%" > PATHS.in
 ./build_dvlib_x86.sh --netcdf /opt/cray/pe/netcdf/4.4.1.1.3/generic
 ```
 
-# Virtualizing lm_f
+# Virtualizing COSMO 2km
 
 
 ### Processing Logs

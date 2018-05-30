@@ -67,13 +67,16 @@ cd 04_lm_f/
 simfs crclim_fine init $SIMFS_DIR/dv_config_files/crCLIM/lmf.dv
 ```
 ## Run
+This is the part that you have to repeat to perform new tests (and maybe re-copy the lm2lm/ if it got wiped from $SCRATCH).
+
 1) Modify INPUT_IO as needed
 
 2) Start DV
 ```
 ssh daint101
 screen
-simfs crclim_fine start_passive > simfs.log 2> simfs.err
+mkdir -p $SIMFS_DIR/logs
+simfs crclim_fine start_passive > $SIMFS_DIR/logs/simfs.log 2> $SIMFS_DIR/logs/simfs.err
 #Press CTRL + A + D to detach
 exit
 ```
@@ -82,6 +85,16 @@ exit
 ```
 sbatch job_withsimfs
 ```
+
+Once the simulation finishes:
+```
+ssh daint101
+screen -r
+#Press CTRL + c to terminate DV
+exit
+exit
+```
+
 
 ### Processing Logs
 

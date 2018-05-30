@@ -30,11 +30,14 @@ cat PATHS.in.daint | sed -e "s%__SDAVI_DIR__%$(pwd)/%" > PATHS.in
 ```
 ./build_dv.sh
 ./build_dvlib_x86.sh --netcdf /opt/cray/pe/netcdf/4.4.1.1.3/generic
-echo "PATH=\$PATH:$(pwd)/build/" >> ~/.bashrc
+echo "SIMFS_DIR=$(pwd)/" >> ~/.bashrc
+echo "PATH=\$PATH:\$SIMFS_DIR/build/" >> ~/.bashrc
+exec bash
 ```
 
 # Virtualizing COSMO 2km
 
+## Prepare the simulation
 1) Clone Salvo's cosmo-pompa (small change to run script in 04_lm_f -- needs PR)
 ```
 cd <dir where you want cosmo -- probably somewhere in $SCRATCH>
@@ -52,8 +55,33 @@ scancel $USER
 ```
 but probably there is a better way.
 
+3) Copy input files of the 2km simulation (stored in $PROJECT)
+```
+#This may take some time
+cp /project/pr04/crclim_onemonth/output/lm2lm/* output/lm2lm/
+```
 
+4) Initialize the SimFS context
+```
+cd 04_lm_f/
+simfs crclim_fine init $SIMFS_DIR/dv_config_files/crCLIM/lmf.dv
+```
+## Run
+1) Modify INPUT_IO as needed
 
+2) Start DV
+```
+ssh daint101
+screen
+simfs crclim_fine start_passive > simfs.log 2> simfs.err
+#Press CTRL + A + D to detach
+exit
+```
+
+3) Start the simulation job
+```
+sbatch job_withsimfs
+```
 
 ### Processing Logs
 

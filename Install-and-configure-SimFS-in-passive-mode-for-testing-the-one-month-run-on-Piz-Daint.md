@@ -11,7 +11,7 @@ wget https://www.lua.org/ftp/lua-5.3.4.tar.gz
 tar -xvf lua-5.3.4.tar.gz
 cd lua-5.3.4
 make linux
-export LUA_PATH=$(pwd)
+export LUA_PATH=$(pwd)/src
 cd ..
 ```
 

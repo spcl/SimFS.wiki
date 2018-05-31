@@ -84,6 +84,7 @@ exit
 
 3) Start the simulation job
 ```
+#default duration is 1h, so it will be killed
 sbatch job_withsimfs
 ```
 

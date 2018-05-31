@@ -33,6 +33,7 @@ cat PATHS.in.daint | sed -e "s%__SDAVI_DIR__%$(pwd)/%" > PATHS.in
 echo "export SIMFS_DIR=$(pwd)/" >> ~/.bashrc
 echo "export PATH=\$PATH:\$SIMFS_DIR/build/" >> ~/.bashrc
 exec bash
+cd ..
 ```
 
 # Virtualizing COSMO 2km

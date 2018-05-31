@@ -81,6 +81,8 @@ This is the part that you have to repeat to perform new tests (and maybe re-copy
 ssh daint101
 screen
 mkdir -p $SIMFS_DIR/logs
+export SIMFS_LOG_LEVEL=2
+export SIMFS_LOG="ERROR,INFO,CLIENT,SIMULATOR,CACHE,PREFETCHER"
 simfs crclim_fine start_passive > $SIMFS_DIR/logs/simfs.log 2> $SIMFS_DIR/logs/simfs.err
 #Press CTRL + A + D to detach
 exit

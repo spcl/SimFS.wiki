@@ -44,9 +44,10 @@ cd <dir where you want cosmo -- probably somewhere in $SCRATCH>
 git clone https://github.com/SalvatoreDiGirolamo/cosmo-pompa -b crclim
 ```
 
-2) Generate files. The way I usually do it is:
+2) Executable and config file generation. The way I usually do it is:
 ```
 cd cosmo-pompa/cosmo/test/climate/crClim2km_DVL/
+cp -r /project/pr04/salvodg/one_month_testing/bin/ .
 ./run_daint.sh 
 #wait that the script submits all the jobs -- there may be errors when launching the analysis tools
 

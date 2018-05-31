@@ -30,8 +30,8 @@ cat PATHS.in.daint | sed -e "s%__SDAVI_DIR__%$(pwd)/%" > PATHS.in
 ```
 ./build_dv.sh
 ./build_dvlib_x86.sh --netcdf /opt/cray/pe/netcdf/4.4.1.1.3/generic
-echo "SIMFS_DIR=$(pwd)/" >> ~/.bashrc
-echo "PATH=\$PATH:\$SIMFS_DIR/build/" >> ~/.bashrc
+echo "export SIMFS_DIR=$(pwd)/" >> ~/.bashrc
+echo "export PATH=\$PATH:\$SIMFS_DIR/build/" >> ~/.bashrc
 exec bash
 ```
 

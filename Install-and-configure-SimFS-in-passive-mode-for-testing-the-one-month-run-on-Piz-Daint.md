@@ -113,7 +113,7 @@ For processing the logs you need to download them on your local machine and inst
 sudo apt-get install r-base
 ```
 
-2) Download (scp) logs from $SIMFS_DIR/logs on Piz Daint to a local folder (will call it <logdir> in the following)
+2) Download (scp) logs from $SIMFS_DIR/logs on Piz Daint to a local folder (will call it `<logdir>` in the following)
 
 3) Download log_processing script from https://www.inf.ethz.ch/personal/salvatore.digirolamo/
 ```

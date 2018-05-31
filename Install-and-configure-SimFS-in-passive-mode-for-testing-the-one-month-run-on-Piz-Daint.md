@@ -105,6 +105,27 @@ exit
 
 
 ### Processing Logs
+For processing the logs you need to download them on your local machine and install R 
+(if not already installed).
+
+1) Install R (Ubuntu/Debian):
+```
+sudo apt-get install r-base
+```
+
+2) Download (scp) logs from $SIMFS_DIR/logs on Piz Daint to a local folder (will call it <logdir> in the following)
+
+3) Download log_processing script from https://www.inf.ethz.ch/personal/salvatore.digirolamo/
+```
+#untar
+tar -xvf logproc.tar
+cd logproc
+
+#process
+./process_logs.sh <logdir>/simfs.log
+```
+
+It should print the table with the statistics computed from the logs and output a plot (in the same folder).
 
 
 

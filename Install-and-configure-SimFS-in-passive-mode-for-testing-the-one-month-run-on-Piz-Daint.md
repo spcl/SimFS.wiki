@@ -56,10 +56,14 @@ scancel $USER
 ```
 but probably there is a better way.
 
-3) Copy input files of the 2km simulation (stored in $PROJECT)
+3) Copy input and restart files of the 2km simulation (stored in $PROJECT)
 ```
 #This may take some time
 cp /project/pr04/crclim_onemonth/output/lm2lm/* output/lm2lm/
+
+#This takes time as well :(
+cp -r /project/pr04/salvodg/cosmo_scratch_bak/restarts/ 04_lm_f/
+
 ```
 
 4) Initialize the SimFS context

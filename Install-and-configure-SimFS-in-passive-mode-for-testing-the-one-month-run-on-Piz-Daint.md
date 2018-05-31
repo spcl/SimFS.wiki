@@ -48,7 +48,7 @@ git clone https://github.com/SalvatoreDiGirolamo/cosmo-pompa -b crclim
 ```
 cd cosmo-pompa/cosmo/test/climate/crClim2km_DVL/
 ./run_daint.sh 
-#wait that the script submit all the jobs -- there may be errors when launching the analysis tools
+#wait that the script submits all the jobs -- there may be errors when launching the analysis tools
 
 #stop the all jobs
 scancel $USER

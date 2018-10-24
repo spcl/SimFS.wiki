@@ -14,4 +14,6 @@ A simulation context identifies a simulation configuration that can be produced 
   - Path to the COSMO configuration file for SimFS. This is a LUA script containing functions to interface a COSMO simulation. The script uses a template that is instantiated with the info read from the INPUT_* files in <ctx_path>. Leave blank for using the default one.
   - COSMO Job template file: this is the template file SimFS uses to restart simulations. Leave blank for using the default one. 
 
-* Index the files 
+* Index the files: Adding a file to index is not required but it allows SimFS to show it as part of the virtualized view (i.e., simfs <ctx_name> ls).
+  - To index a file type the following command: `simfs <ctx name> index <file path>`. If the file belongs to the output directory of the context specified with <ctx name>, then the file will be indexed.
+  - Use the script <SIMFS dir>/examples/crClim/tools/cosmo_output.py to list all the files produced by a COSMO simulation. E.g., `examples/crClim/tools/cosmo_output.py <ctx path`

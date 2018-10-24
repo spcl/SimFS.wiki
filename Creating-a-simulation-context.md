@@ -16,4 +16,4 @@ A simulation context identifies a simulation configuration that can be produced 
 
 * Index the files: Adding a file to index is not required but it allows SimFS to show it as part of the virtualized view (i.e., simfs <ctx_name> ls).
   - To index a file type the following command: `simfs <ctx name> index <file path>`. If the file belongs to the output directory of the context specified with <ctx name>, then the file will be indexed.
-  - Use the script <SIMFS dir>/examples/crClim/tools/cosmo_output.py to list all the files produced by a COSMO simulation. E.g., `examples/crClim/tools/cosmo_output.py <ctx path`
+  - Use the script <SIMFS dir>/examples/crClim/tools/cosmo_output.py to list all the files produced by a COSMO simulation. E.g., `examples/crClim/tools/cosmo_output.py <ctx path> <output dir>` where <output dir> is the absolute path to the simulation output directory.

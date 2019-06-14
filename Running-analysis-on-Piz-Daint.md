@@ -44,7 +44,7 @@ A profiling file example is reported here:
 # Runtime: 0.010373 s (overhead: 0.000000 %) 2 records
 ```
 
-#Notes
+## Notes
 
 * in the current settings, the analysis job may be delayed of zero, one, or more simulation jobs times. So please set the walltime of the analysis job so to account for that. This is bad, but we are looking for solutions to it. ;) 
 

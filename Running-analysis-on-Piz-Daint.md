@@ -3,7 +3,7 @@
 ```
 source /apps/pr/pr04/SimFS/simfs_daint.env 
 ```
-Make sure the simfs command is available. 
+Make sure the ```simfs``` command is available. 
 
 ## 2) Start the DV server
 ```

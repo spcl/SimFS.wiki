@@ -1,21 +1,22 @@
 
-* Source the script to set the environment up:
+## 1) Source the script to set the environment up:
 ```
 source /apps/pr/pr04/SimFS/simfs_daint.env 
 ```
 Make sure the simfs command is available. 
 
-* Start the DV server
+## 2) Start the DV server
 ```
 simfs <ctx_name> start
 ```
 
-* Run the analysis application as:
+## 3) Run the analysis application as:
 ```
 simfs <ctx_name> run srun <analysis command and args>
 ```
 
-* Alternatively, the analysis can be profiled by running it with the ```profile_run``` command:
+### Profiling
+Alternatively, the analysis can be profiled by running it with the ```profile_run``` command:
 ```
 simfs <ctx_name> profile_run srun <analysis command and args>
 ```

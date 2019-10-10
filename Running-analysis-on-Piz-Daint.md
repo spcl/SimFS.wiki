@@ -55,7 +55,9 @@ A profiling file example is reported here:
   dvl_nc_open             3             0          1 20921355.134810            0 
  dvl_nc_close             3             4          0 20936228.944207            0 
  dvl_nc_close             3             4          1 20936318.677306            0 
-# Runtime: 0.010373 s (overhead: 0.000000 %) 2 records
+...
+# Runtime: 119.310062 s (overhead: 0.000006 %) 121 records
+
 ```
 
 The operation ID delimits the beginning and the ending of the operation (0: begin; 1: end). The operation count is just the incremental count of the operation seen by DVLib. The operation ID is the numerical ID of the operation. Time is microseconds.

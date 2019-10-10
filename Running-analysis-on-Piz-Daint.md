@@ -30,19 +30,41 @@ A profiling file example is reported here:
 ```
 ➜  precip_tracking_3mP cat lsb.profile.r0
 # Sysname : Linux
-# Nodename: daint106
-# Release : 4.4.162-94.72-default
-# Version : #1 SMP Mon Nov 12 18:57:45 UTC 2018 (9de753f)
+# Nodename: salvo-tp
+# Release : 5.0.0-29-generic
+# Version : #31~18.04.1-Ubuntu SMP Thu Sep 12 18:29:21 UTC 2019
 # Machine : x86_64
-# Execution time and date (UTC): Fri Jun 14 09:24:24 2019
-# Execution time and date (local): Fri Jun 14 11:24:24 2019
+# Execution time and date (UTC): Thu Oct 10 08:30:24 2019
+# Execution time and date (local): Thu Oct 10 10:30:24 2019
 # Reported time measurements are in microseconds
 # pretty output format
-      op_name     op_count       id         time     overhead 
-  dvl_nc_open             0          0 2288.115479            0 
- dvl_nc_close             0          4 9924.186523            0 
+      op_name     op_count        op_id       id         time     overhead 
+  dvl_nc_open             0             0          0 7455.064976            0 
+  dvl_nc_open             0             0          1 161990.636941            0 
+ dvl_nc_close             0             4          0 175824.353921            0 
+ dvl_nc_close             0             4          1 175981.968844            0 
+  dvl_nc_open             1             0          0 1737981.322333            1 
+  dvl_nc_open             1             0          1 1879151.249720            0 
+ dvl_nc_close             1             4          0 1891595.426036            0 
+ dvl_nc_close             1             4          1 1891669.816765            0 
+  dvl_nc_open             2             0          0 4356867.166327            0 
+  dvl_nc_open             2             0          1 10649987.550816            0 
+ dvl_nc_close             2             4          0 10662485.854737            0 
+ dvl_nc_close             2             4          1 10662573.341084            0 
+  dvl_nc_open             3             0          0 10896696.162718            0 
+  dvl_nc_open             3             0          1 20921355.134810            0 
+ dvl_nc_close             3             4          0 20936228.944207            0 
+ dvl_nc_close             3             4          1 20936318.677306            0 
 # Runtime: 0.010373 s (overhead: 0.000000 %) 2 records
 ```
+
+The profiling results can be visualized with the script that is in `utils/plot_profile_info.R`:
+```
+Rscript --vanilla ./plot_profile_info.R <profiling output file> <output pdf path>
+```
+
+Here is an example of the generated plot:
+![](https://github.com/spcl/SimFS/blob/master/utils/profile_plot.png)
 
 ## Notes
 

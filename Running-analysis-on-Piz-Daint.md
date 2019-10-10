@@ -60,7 +60,7 @@ A profiling file example is reported here:
 
 ```
 
-The operation ID delimits the beginning and the ending of the operation (0: begin; 1: end). The operation count is just the incremental count of the operation seen by DVLib. The operation ID is the numerical ID of the operation. Time is microseconds.
+The operation ID delimits the beginning and the ending of the operation (0: begin; 1: end). The operation count is just the incremental count of the operation seen by DVLib. The operation ID is the numerical ID of the operation. The reported time (in microseconds) is the time at which the event has been seen (relative the analysis starting time). 
 
 The profiling results can be visualized with the script that is in `utils/plot_profile_info.R`:
 ```

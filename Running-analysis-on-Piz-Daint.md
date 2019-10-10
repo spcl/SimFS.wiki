@@ -63,7 +63,7 @@ The profiling results can be visualized with the script that is in `utils/plot_p
 Rscript --vanilla ./plot_profile_info.R <profiling output file> <output pdf path>
 ```
 
-***Note:*** R is required to run this script (```apt-get install r-base```)
+**Note:** R is required to run this script (```apt-get install r-base```)
 
 Here is an example of the generated plot:
 ![](https://github.com/spcl/SimFS/blob/master/utils/profile_plot.png)

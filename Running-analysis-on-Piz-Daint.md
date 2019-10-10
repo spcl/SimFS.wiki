@@ -58,6 +58,8 @@ A profiling file example is reported here:
 # Runtime: 0.010373 s (overhead: 0.000000 %) 2 records
 ```
 
+The operation ID delimits the beginning and the ending of the operation (0: begin; 1: end). The operation count is just the incremental count of the operation seen by DVLib. The operation ID is the numerical ID of the operation. Time is microseconds.
+
 The profiling results can be visualized with the script that is in `utils/plot_profile_info.R`:
 ```
 Rscript --vanilla ./plot_profile_info.R <profiling output file> <output pdf path>
